@@ -1,7 +1,5 @@
 Welcome to the RSE wiki!
 
-Web 
+Development/Debug
 
-iOS
-
-Android
+Release

@@ -7,9 +7,11 @@ An outline the processes of RSE.
 The most important packages/dependencies used.
 
 - [Flutter](https://docs.flutter.dev/)
+  - Build for web, iOS, and Android at the same time.
 - [Go Router](https://pub.dev/packages/go_router)
 - [Flutter Bloc](https://pub.dev/packages/flutter_bloc)
 - [Github Actions](https://docs.github.com/en/actions)
+- [Flutter Localizations](https://docs.flutter.dev/accessibility-and-localization/internationalization)
 - [Sync Fusion Charts](https://pub.dev/packages/syncfusion_flutter_charts)
 - [Firebase](https://firebase.google.com/docs/flutter/setup?platform=ios)
   - [Analytics](https://firebase.google.com/docs/analytics)

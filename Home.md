@@ -49,3 +49,10 @@ these more easily.
 - Kitty
 - Android Studio
 - Visual Studio Code
+
+[Flutter awesome](https://flutterawesome.com/tag/timeline/)
+
+[Bricks](https://brickhub.dev/bricks/model/0.7.1)
+[Shared Pref](https://pub.dev/packages/shared_preferences)
+[Equatable](https://pub.dev/packages/equatable)
+[Freezed](https://pub.dev/packages/freezed)

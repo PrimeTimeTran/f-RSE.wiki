@@ -1,6 +1,6 @@
 # Welcome to the RSE Wiki
 
-A living document which outlines the processes of RSE.
+An outline the processes of RSE.
 
 ## Dependencies
 
@@ -18,6 +18,14 @@ The most important packages/dependencies used.
   - [App Distribution](https://firebase.google.com/docs/app-distribution)
   - [Performance Monitoring](https://firebase.google.com/docs/perf-mon)
 
+## Development
+
+Platform specific guides for local development.
+
+- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
+- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
+- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
+
 ## Workflow
 
 A 10,000 ft overview of how we build.
@@ -30,29 +38,22 @@ A 10,000 ft overview of how we build.
   - Tag branch with version.
 - Merge release into `main`.
 - Releasing
-  - Netlify builds and releases to prod.
-  - A Github action uses Firebase app distribution to to distribute.
-
-## Development
-
-Platform specific guides for local development.
-
-- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
-- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
-- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
+  - Netlify builds and releases to prod web.
+  - A [Github action](https://github.com/features/actions) uses Firebase [app distribution](https://firebase.google.com/docs/app-distribution) to to distribute.
 
 ## Tools
 
-Most commonly used. You're free to user others but we can help you troubleshoot issues with
+Most commonly used. You're free to use others but we can help you troubleshoot issues with
 these more easily.
 
 - Kitty
 - Android Studio
 - Visual Studio Code
 
-[Flutter awesome](https://flutterawesome.com/tag/timeline/)
+## References
 
-[Bricks](https://brickhub.dev/bricks/model/0.7.1)
-[Shared Pref](https://pub.dev/packages/shared_preferences)
-[Equatable](https://pub.dev/packages/equatable)
-[Freezed](https://pub.dev/packages/freezed)
+- [Flutter awesome](https://flutterawesome.com/tag/timeline/)
+- [Bricks](https://brickhub.dev/bricks/model/0.7.1)
+- [Shared Pref](https://pub.dev/packages/shared_preferences)
+- [Equatable](https://pub.dev/packages/equatable)
+- [Freezed](https://pub.dev/packages/freezed)

@@ -1,4 +1,4 @@
-# Welcome to the RSE Wiki
+# Overview
 
 An outline the processes of RSE.
 
@@ -25,7 +25,7 @@ The most important packages/dependencies used.
   - [App Distribution](https://firebase.google.com/docs/app-distribution)
   - [Performance Monitoring](https://firebase.google.com/docs/perf-mon)
 
-## Development
+## Development Guides
 
 Platform specific guides for local development.
 
@@ -33,7 +33,7 @@ Platform specific guides for local development.
 - [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
 - [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
 
-## Workflow
+## Dev Workflow
 
 A 10,000 ft overview of how we develop, merge, and release.
 

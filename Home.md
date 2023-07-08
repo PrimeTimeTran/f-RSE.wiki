@@ -9,10 +9,15 @@ The most important packages/dependencies used.
 - [Flutter](https://docs.flutter.dev/)
   - Build for web, iOS, and Android at the same time.
 - [Go Router](https://pub.dev/packages/go_router)
+  - Routing for web & mobile made relatively easy.
 - [Flutter Bloc](https://pub.dev/packages/flutter_bloc)
+  - State management.
 - [Github Actions](https://docs.github.com/en/actions)
+  - Automated work flows for everything from updating code coverage to l10n.
 - [Flutter Localizations](https://docs.flutter.dev/accessibility-and-localization/internationalization)
+  - Add internationalization to your app.
 - [Sync Fusion Charts](https://pub.dev/packages/syncfusion_flutter_charts)
+  - Build beautiful charts.
 - [Firebase](https://firebase.google.com/docs/flutter/setup?platform=ios)
   - [Analytics](https://firebase.google.com/docs/analytics)
   - [Crashlytics](https://firebase.google.com/docs/crashlytics)
@@ -30,7 +35,7 @@ Platform specific guides for local development.
 
 ## Workflow
 
-A 10,000 ft overview of how we build.
+A 10,000 ft overview of how we develop, merge, and release.
 
 - Branch from `develop`.
   - Name feature branch with pattern `feature/issue-number`.
@@ -45,8 +50,7 @@ A 10,000 ft overview of how we build.
 
 ## Tools
 
-Most commonly used. You're free to use others but we can help you troubleshoot issues with
-these more easily.
+Our commonly used tools. Feel free to use others but we currently like these.
 
 - Kitty
 - Android Studio

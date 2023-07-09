@@ -6,6 +6,8 @@ An outline the processes of RSE.
 
 The most important packages/dependencies used.
 
+## Major
+
 - [Flutter](https://docs.flutter.dev/)
   - Build for web, iOS, and Android at the same time.
 - [Go Router](https://pub.dev/packages/go_router)
@@ -25,7 +27,7 @@ The most important packages/dependencies used.
   - [App Distribution](https://firebase.google.com/docs/app-distribution)
   - [Performance Monitoring](https://firebase.google.com/docs/perf-mon)
 
-### Minor Dependencies
+### Minor
 
 - [Shared Pref](https://pub.dev/packages/shared_preferences)
 - [Equatable](https://pub.dev/packages/equatable)

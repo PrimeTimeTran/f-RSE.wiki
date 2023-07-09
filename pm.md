@@ -1,6 +1,6 @@
 # How we manage projects
 
-## Storypoints
+## Story Points
 
 ![Preview](./assets/story%20points.png)
 

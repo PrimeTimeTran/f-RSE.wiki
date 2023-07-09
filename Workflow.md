@@ -1,4 +1,4 @@
-# Development
+# Git Workflow
 
 - Branch from `develop` to `feature/issue-number`.
   - Do work.

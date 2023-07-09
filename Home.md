@@ -25,13 +25,19 @@ The most important packages/dependencies used.
   - [App Distribution](https://firebase.google.com/docs/app-distribution)
   - [Performance Monitoring](https://firebase.google.com/docs/perf-mon)
 
+### Minor Dependencies
+
+- [Shared Pref](https://pub.dev/packages/shared_preferences)
+- [Equatable](https://pub.dev/packages/equatable)
+- [Freezed](https://pub.dev/packages/freezed)
+
 ## Development Guides
 
 Platform specific guides for local development.
 
-- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
-- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
-- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Development)
+- [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/Android)
+- [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/iOS)
+- [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/Web)
 
 ## Dev Workflow
 
@@ -52,14 +58,17 @@ A 10,000 ft overview of how we develop, merge, and release.
 
 Our commonly used tools. Feel free to use others but we currently like these.
 
-- Kitty
-- Android Studio
-- Visual Studio Code
+- [Kitty](https://sw.kovidgoyal.net/kitty/overview/)
+  - A fast terminal/iterm2 replacement
+- [Android Studio](https://developer.android.com/studio?gclid=Cj0KCQjwtamlBhD3ARIsAARoaExar6l7qAyNwmY7Vss-F5ouOtoFe4ERuCgevAMmaz_8B5dxO7gVY-AaAvFMEALw_wcB&gclsrc=aw.ds)
+  - IDE for Android app development. Works better for Flutter development than VSCode from my experience
+- [Visual Studio Code](https://code.visualstudio.com/)
+  - All around great lightweight code editor.
+- [Azure Data Studio](https://learn.microsoft.com/en-us/sql/azure-data-studio/download-azure-data-studio?view=sql-server-ver16&tabs=redhat-install%2Credhat-uninstall)
+  - Cross platform database tool
+- [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+  - Run containerized apps
 
 ## References
 
 - [Flutter awesome](https://flutterawesome.com/tag/timeline/)
-- [Bricks](https://brickhub.dev/bricks/model/0.7.1)
-- [Shared Pref](https://pub.dev/packages/shared_preferences)
-- [Equatable](https://pub.dev/packages/equatable)
-- [Freezed](https://pub.dev/packages/freezed)

@@ -1,16 +1,17 @@
-# Pages
+# Product
 
 - [Home](https://github.com/PrimeTimeTran/f-RSE/wiki)
-- [Project Management](https://github.com/PrimeTimeTran/f-RSE/wiki/pm)
+- [Project Management](https://github.com/PrimeTimeTran/f-RSE/wiki/Project-Management)
+- [Git Workflow](https://github.com/PrimeTimeTran/f-RSE/wiki/workflow)
+- [Release](https://github.com/PrimeTimeTran/f-RSE/wiki/release)
 
 ## Development
 
-- [Git Workflow](https://github.com/PrimeTimeTran/f-RSE/wiki/workflow)
+- [Android Studio](https://github.com/PrimeTimeTran/f-RSE/wiki/Android-Studio)
 - [Android](https://github.com/PrimeTimeTran/f-RSE/wiki/android)
 - [iOS](https://github.com/PrimeTimeTran/f-RSE/wiki/iOS)
 - [Web](https://github.com/PrimeTimeTran/f-RSE/wiki/web)
-- [Release](https://github.com/PrimeTimeTran/f-RSE/wiki/release)
 
 ## References
 
-- [Release](https://github.com/PrimeTimeTran/f-RSE/wiki/references)
+- [Useful links](https://github.com/PrimeTimeTran/f-RSE/wiki/references)
